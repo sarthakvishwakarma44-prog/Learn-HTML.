@@ -1,0 +1,39 @@
+body {
+    background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y29kaW5nfGVufDB8fDB8fHww&auto=format&fit=crop&w=500&q=60");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.topicswillbecoveredhere {
+    font-size: 20px;
+    color: rgb(110, 73, 190);
+}
+.topicspoint {
+    text-align: center;
+}
+.learningcine {
+    text-align: center;
+    color: rgba(187, 52, 250, 0.93);
+}
+.htmlcine {
+    text-align: center;
+    color: rgba(202, 22, 157, 0.645);
+    font-size: xx-large;
+    font-style: italic;
+}
+.fwlywts {
+    text-align: center;
+    color: rgba(12, 173, 87, 0.511);
+}
+div {
+    text-align: center;
+    font-size: x-large;
+}
+a {
+    color: rgb(174, 5, 225);
+}
+.biaetopics {
+    color: rgba(111, 133, 86, 0.721);
+}
+p {
+    color: rgb(130, 15, 59);
+}

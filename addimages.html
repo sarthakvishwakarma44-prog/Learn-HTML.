@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sarthak Vishwakarma">
+    <meta name="description" content="What are you trying">
+    <title>Add Images.</title>
+    <link rel="stylesheet" href="basi.css">
+</head>
+
+<body>
+    <h1>Add Images.</h1>
+    <p><strong>Adding images to your HTML page involves using the `` element.</strong></p>
+    <p>Here are the key components and best practices for incorporating images:</p>
+    <ul>
+        <li>The `` element: This is a self-closing tag used to embed images in a webpage. It requires a src (source) attribute, which specifies the path to the image file.</li>
+    </ul>
+    <ul>
+        <li>alt attribute: This is crucial for accessibility. It provides a text description of the image for assistive technology, like screen readers, and displays if the image fails to load</li>
+    </ul>
+    <ul>
+        <li>title attribute: Offers supplementary information about the image that displays when a user hovers over it, though it is not considered accessible for screen readers</li>
+    </ul>
+    <ul>
+        <li>figure and figcaption elements: Use these to associate an image with a caption. Wrapping an tag in a element with a `` ensures the browser and assistive technology recognize the caption as directly related to that image.</li>
+    </ul>
+    <ul>
+        <li>Optimization Attributes:</li>
+        <ul>
+            <li>loading="lazy": Tells the browser to defer loading the image until it is needed (near the viewport), which improves page load performance.</li>
+            <li>width and height: Providing these dimensions helps the browser allocate space for the image before it loads, preventing layout shifts.</li>
+        </ul>
+    </ul>
+    <button id="backToTop" title="Go to top">Go to Top</button>
+    <a href="semantictags.html"><button class="bttnt">Next topics.→</button></a>
+    <script src="scriptfortopbutton.js"></script>
+</body>
+</html>

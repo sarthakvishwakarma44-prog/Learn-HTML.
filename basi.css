@@ -1,0 +1,54 @@
+body {
+    background-color: darkcyan;
+}
+.programmer-box {
+    width: 300px;
+    height: 250px;
+    border: 3px solid black;
+    border-radius: 8px;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: aliceblue;
+}
+h1 {
+    text-align: center;
+    color: white;
+}
+p {
+    color: whitesmoke;
+}
+ol {
+    color: whitesmoke;
+}
+#backToTop {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 99;
+  border: none;
+  outline: none;
+  background-color: #a00ac6ab;
+  color: white;
+  cursor: pointer;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: opacity 0.3s ease;
+}
+#backToTop:hover {
+  background-color: #555;
+}
+.bttnt {
+    background-color: rgba(127, 10, 67, 0.912);
+    border: none;
+    color: white;
+    padding: 12px 24px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 4px;
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Sarthak Vishwakarma">
+    <meta name="description" content="What are you trying">
+    <title>Head Elements.</title>
+    <link rel="stylesheet" href="basi.css">
+</head>
+
+<body>
+    <h1>Head Elements</h1>
+    <p><strong>Head Elements is a type of container that holds machine-readable information (metadata) about a web page.</strong></p>
+    <p>But before this, I will teach you the structure of HTML.</p>
+    <div class="programmer-box">
+                &lt;!DOCTYPE html&gt;
+                <br>
+                <br>&lt;head lang="en"&gt;
+                <br>
+                <br>&lt;head&gt;
+                <br>&lt;/head&gt;
+                <br>
+                <br>&lt;body&gt;
+                <br>&lt;/body&gt;
+                <br>
+                <br>&lt;/html&gt;            
+    </div>
+    <p>This is the structure of html. Inside <strong>head</strong> elements, we put machine-readable information (metadata) about a web page. This data was not directly shown in your webpage. And why I saided "not directly" you will know after practicing this and also after this topics.</p>
+    <p>Inside <strong>body</strong> elements and we said elements becuase, like to form compound we need elements so like this to form web page we need elements. So The body element in HTML acts as the main container for all the visible content of a web page.</p>
+    <p>&lt;element&gt; called opening tag.</p>
+    <p>&lt;/element&gt; called closing tag.</p>
+    <hr>
+    <p>There are exactly 7 valid elements that can be placed directly between the &lt;head&gt;HERE&lt;/head&gt; tag:</p>
+    <ol>
+        <li>
+            <h3>&lt;title&gt;&lt;/title&gt;</h3>
+        </li>
+        <ul>
+            <li>
+                <strong>Purpose:</strong> Defines the title of the document.
+            </li>
+            <li>
+                <strong>Usage:</strong> Displays text in the browser's title bar or tab and is critical for SEO.
+            </li>
+            <li>
+                <strong>Note:</strong> Only one &lt;title&gt; element is permitted per document.
+            </li>
+        </ul>
+        <li>
+            <h3>&lt;meta&gt;</h3>
+        </li>
+        <ul>
+            <li>
+                <strong>Purpose:</strong> Specifies structured metadata such as character encoding, page description, author, and viewport settings.
+            </li>
+            <li>
+                <strong>Usage:</strong> Common examples include &lt;meta charset="utf-8"&gt; <meta charset="utf-8"> for encoding and viewport tags for mobile responsiveness.
+            </li>
+        </ul>
+        <li>
+            <h3>&lt;link&gt;</h3>
+        </li>
+        <ul>
+            <li>
+                <strong>Purpose:</strong> Specifies relationships between the current document and external resources.
+            </li>
+            <li>
+                <strong>Usage:</strong> Most frequently used to link external CSS stylesheets or to add a favicon to the browser tab.
+            </li>
+        </ul>
+        <li>
+            <h3>&lt;style&gt;</h3>
+        </li>
+        <ul>
+            <li>
+                <strong>Purpose:</strong> Contains internal CSS styling rules for the document.
+            </li>
+            <li>
+                <strong>Usage:</strong> Embeds styles directly within the page when an external stylesheet is not used.
+            </li>
+        </ul>
+        <li>
+            <h3>&lt;script&gt;</h3>
+        </li>
+        <ul>
+            <li>
+                <strong>Purpose:</strong> Embeds or references executable client-side JavaScript code.
+            </li>
+            <li>
+                <strong>Usage:</strong> Can point to an external file via the src attribute or hold raw script logic.
+            </li>
+        </ul>
+        <li>
+            <h3>&lt;nonscript&gt;</h3>
+        </li>
+        <ul>
+            <li>
+                <strong>Purpose:</strong>  Provides alternative content for users who have disabled JavaScript or use a browser that does not support it.
+            </li>
+            <li>
+                <strong>Usage:</strong> Typically displays a message warning the user that the site requires scripts to function properly.
+            </li>
+        </ul>
+        <li>
+            <h3>&lt;base&gt;</h3>
+        </li>
+        <ul>
+            <li>
+                <strong>Purpose:</strong>  Defines the base URL and target for all relative URLs contained within the document.
+            </li>
+            <li>
+                <strong>Usage:</strong> There can be a maximum of one &lt;base&gt; element per page.
+            </li>
+        </ul>
+    </ol>
+    <button id="backToTop" title="Go to top">Go to Top</button>
+    <a href="textbasics.html"><button class="bttnt">Next topics.→</button></a>
+    <script src="scriptfortopbutton.js"></script>
+</body>
+</html>

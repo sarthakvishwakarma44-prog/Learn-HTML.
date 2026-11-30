@@ -1,0 +1,21 @@
+.basicshtmltopics {
+    font-size: 60px;
+    text-align: center;
+    color: #4329d7b4;
+    margin-top: 10px;
+}
+a {
+    color: rgb(174, 5, 225);
+}
+p {
+    color: rgb(130, 15, 59);
+}
+body {
+    background-image: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y29kaW5nfGVufDB8fDB8fHww&auto=format&fit=crop&w=500&q=60");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+div {
+    text-align: center;
+    font-size: larger;
+}
